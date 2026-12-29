@@ -760,7 +760,7 @@ Keyword Detected
 * GPS and geolocation services
 * AI-powered speech recognition
 * A* pathfinding algorithm for safe navigation
-* Designing scalable real-time safety systems
+* Designing scalable real-time safety systems..
 
 ---
 
